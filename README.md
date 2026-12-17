@@ -116,16 +116,6 @@ Atualmente, trabalho em projetos web, aprimorando minhas habilidades e explorand
 
 ---
 
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/davidmarceliino/davidmarceliino/output/github-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
-
-</div>
-
----
-
 ## 📫 Connect With Me
 
 <div align="center">
