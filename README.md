@@ -91,7 +91,30 @@ Atualmente, trabalho em projetos web, aprimorando minhas habilidades e explorand
 
 ### 📈 Contribution Activity
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=davidmarceliino&bg_color=000000&color=15e5a6&line=07e9a5&point=0a855c&area=true&hide_border=true)](https://github.com/davidmarceliino)
+<div align="center">
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=davidmarceliino&bg_color=0d1117&color=15e5a6&line=15e5a6&point=ffffff&area=true&hide_border=true" alt="GitHub Contribution Activity Graph" width="100%"/>
+
+</div>
+
+---
+
+### 📫 Connect with me
+
+<div align="center">
+
+<a href="https://github.com/davidmarceliino">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+</a>
+<a href="https://www.instagram.com/upweeb/">
+<img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"/>
+</a>
+
+<br/><br/>
+
+**Building ideas into digital experiences.** 🚀
+
+</div>
 
 ---
 
